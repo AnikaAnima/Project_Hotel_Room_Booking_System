@@ -1,0 +1,145 @@
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e0f2fe, #f8fafc);
+    min-height: 100vh;
+}
+
+/* ===== TOPBAR ===== */
+.topbar {
+    background: #1e3a8a;
+    color: white;
+    padding: 18px 40px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.topbar h2 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* ===== HEADINGS ===== */
+h3 {
+    text-align: center;
+    color: #1e40af;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+/* ===== LABEL ===== */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #374151;
+    font-size: 16px;
+}
+
+/* ===== DATE INPUT ===== */
+input[type="date"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+input[type="date"]:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 8px rgba(37, 99, 235, 0.3);
+}
+
+/* ===== BUTTON ===== */
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* ===== REPORT RESULT ===== */
+#dailyReportResult {
+    margin-top: 35px;
+    background: #f8fafc;
+    border-left: 5px solid #2563eb;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 120px;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+}
+
+/* ===== REPORT TABLE STYLE ===== */
+#dailyReportResult table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#dailyReportResult th,
+#dailyReportResult td {
+    border: 1px solid #d1d5db;
+    padding: 12px;
+    text-align: center;
+}
+
+#dailyReportResult th {
+    background: #2563eb;
+    color: white;
+}
+
+#dailyReportResult tr:nth-child(even) {
+    background: #eff6ff;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 92%;
+        padding: 20px;
+    }
+
+    .topbar {
+        padding: 15px 20px;
+    }
+
+    .topbar h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

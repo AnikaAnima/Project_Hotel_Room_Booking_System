@@ -1,0 +1,165 @@
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+    min-height: 100vh;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    width: 700px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== HEADINGS ===== */
+h3 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+h4 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+/* ===== LABELS ===== */
+label {
+    font-weight: bold;
+    color: #374151;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+/* ===== INPUTS ===== */
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+input[type="number"]:focus,
+select:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 6px rgba(37, 99, 235, 0.4);
+}
+
+/* ===== BUTTONS ===== */
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #f9fafb;
+}
+
+table td {
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    font-size: 15px;
+}
+
+table tr:first-child {
+    background: #eff6ff;
+}
+
+table tr:last-child {
+    background: #dbeafe;
+    font-weight: bold;
+}
+
+/* ===== PAYMENT FORM ===== */
+#paymentForm {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 1px solid #dbeafe;
+}
+
+/* ===== MESSAGE BOX ===== */
+#paymentMsg {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ===== BILL DETAILS ===== */
+#billDetails {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f1f5f9;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+}
+
+/* ===== HR ===== */
+hr {
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    margin: 25px 0;
+}
+
+/* ===== BACK BUTTON ===== */
+.back-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-btn {
+    background: #475569;
+    padding: 12px 24px;
+}
+
+.back-btn:hover {
+    background: #334155;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
