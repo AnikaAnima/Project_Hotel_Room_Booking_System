@@ -14,14 +14,14 @@ function loadBill(){
 
                 var d = res.data;
 
-                document.getElementById("baseAmount").innerHTML    = d.base_amount;
-                document.getElementById("extrasAmount").innerHTML  = d.extras_amount;
+                document.getElementById("baseAmount").innerHTML = d.base_amount;
+                document.getElementById("extrasAmount").innerHTML = d.extras_amount;
                 document.getElementById("discountAmount").innerHTML = d.discount_amount;
-                document.getElementById("totalAmount").innerHTML   = d.total_amount;
+                document.getElementById("totalAmount").innerHTML = d.total_amount;
                 document.getElementById("loyaltyBalance").innerHTML = d.loyalty_balance || 0;
 
-                document.getElementById("payBillingId").value      = d.billing_id;
-                document.getElementById("payGuestId").value        = d.guest_id;
+                document.getElementById("payBillingId").value = d.billing_id;
+                document.getElementById("payGuestId").value = d.guest_id;
                 document.getElementById("payBookingIdHidden").value = d.booking_id;
 
                 document.getElementById("paymentForm").style.display = "block";
@@ -43,9 +43,9 @@ function loadBill(){
 }
 function applyLoyaltyDiscount(){
 
-    var billing_id    = document.getElementById("payBillingId").value;
-    var guest_id      = document.getElementById("payGuestId").value;
-    var booking_id    = document.getElementById("payBookingIdHidden").value;
+    var billing_id = document.getElementById("payBillingId").value;
+    var guest_id = document.getElementById("payGuestId").value;
+    var booking_id = document.getElementById("payBookingIdHidden").value;
     var redeem_points = document.getElementById("redeemPoints").value;
 
     var xhr = new XMLHttpRequest();
@@ -66,15 +66,15 @@ function applyLoyaltyDiscount(){
 
     xhr.send(
         "action=ApplyLoyalty" +
-        "&billing_id="    + encodeURIComponent(billing_id) +
-        "&guest_id="      + encodeURIComponent(guest_id) +
-        "&booking_id="    + encodeURIComponent(booking_id) +
+        "&billing_id=" + encodeURIComponent(billing_id) +
+        "&guest_id=" + encodeURIComponent(guest_id) +
+        "&booking_id=" + encodeURIComponent(booking_id) +
         "&redeem_points=" + encodeURIComponent(redeem_points)
     );
 }
 function processPayment(){
 
-    var billing_id     = document.getElementById("payBillingId").value;
+    var billing_id = document.getElementById("payBillingId").value;
     var payment_method = document.getElementById("paymentMethod").value;
 
     var xhr = new XMLHttpRequest();
@@ -95,7 +95,7 @@ function processPayment(){
 
     xhr.send(
         "action=ProcessPayment" +
-        "&billing_id="     + encodeURIComponent(billing_id) +
+        "&billing_id=" + encodeURIComponent(billing_id) +
         "&payment_method=" + encodeURIComponent(payment_method)
     );
 }

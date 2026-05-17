@@ -38,7 +38,6 @@ class RoomStatusModel {
         }
 
         $sql .= " ORDER BY r.floor ASC, r.room_number ASC";
-
         $stmt = $this->conn->prepare($sql);
 
         if(!empty($params)){

@@ -1,5 +1,6 @@
 <?php
 session_start();
+
 include_once("../Model/ReceptionistModel.php");
 header("Content-Type: application/json");
 
@@ -19,10 +20,8 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
         }else{
             echo json_encode(["status" => "fail", "message" => "Invalid email or password"]);
         }
-
         exit;
     }
-
 }
 
 echo json_encode(["status" => "fail", "message" => "Invalid Request"]);

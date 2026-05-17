@@ -1,4 +1,10 @@
 <?php
+session_start();
+ 
+if(!isset($_SESSION["receptionist_email"])){
+    echo json_encode(["status" => "fail", "message" => "Unauthorized"]);
+    exit;
+}
 include_once("../Model/RoomStatusModel.php");
 header("Content-Type: application/json");
 $RoomStatusModel = new RoomStatusModel();

@@ -3,6 +3,7 @@
 <head>
     <title>Payments</title>
     <link rel="stylesheet" href="../Asset/PaymentStyle.css">
+    <script src="../Asset/Payment_ajax.js"></script>
 </head>
 <body>  
 
@@ -16,7 +17,7 @@
 
         <div id="billDetails"></div>
 
-        <div id="paymentForm" style="display:none;">
+        <div id="paymentForm" >
             <hr>
             <h4>Bill Summary</h4>
 
@@ -56,7 +57,7 @@
 
     </div>
 
-    <script src="../Asset/Payment_ajax.js"></script>
+    
     <div class="back-section">
     <a href="ReceptionistDashboardView.php">
         <button class="back-btn">← Back Dashboard</button>

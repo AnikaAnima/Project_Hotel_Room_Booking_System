@@ -1,5 +1,11 @@
 <?php
 session_start();
+ 
+if(!isset($_SESSION["receptionist_email"])){
+    echo json_encode(["status" => "fail", "message" => "Unauthorized"]);
+    exit;
+}
+
 include_once("../Model/PaymentModel.php");
 header("Content-Type: application/json");
 
@@ -9,7 +15,6 @@ $PaymentModel = new PaymentModel();
 if($_SERVER["REQUEST_METHOD"] === "GET"){
 
     if(isset($_GET["action"]) && $_GET["action"] === "GetBill"){
-
         $booking_id = $_GET["booking_id"] ?? "";
 
         $data = $PaymentModel->getBill($booking_id);
@@ -28,9 +33,9 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
 
     if(isset($_POST["action"]) && $_POST["action"] === "ApplyLoyalty"){
 
-        $billing_id    = $_POST["billing_id"]    ?? "";
-        $guest_id      = $_POST["guest_id"]      ?? "";
-        $booking_id    = $_POST["booking_id"]    ?? "";
+        $billing_id = $_POST["billing_id"]  ?? "";
+        $guest_id = $_POST["guest_id"] ?? "";
+        $booking_id = $_POST["booking_id"] ?? "";
         $redeem_points = $_POST["redeem_points"] ?? 0;
 
         $result = $PaymentModel->applyLoyaltyDiscount($billing_id, $guest_id, $booking_id, $redeem_points);
@@ -46,7 +51,7 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
 
     if(isset($_POST["action"]) && $_POST["action"] === "ProcessPayment"){
 
-        $billing_id      = $_POST["billing_id"]      ?? "";
+        $billing_id = $_POST["billing_id"] ?? "";
         $payment_method  = $_POST["payment_method"]  ?? "";
 
         $result = $PaymentModel->processPayment($billing_id, $payment_method);

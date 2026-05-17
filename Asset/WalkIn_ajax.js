@@ -1,8 +1,8 @@
 function checkWalkInAvailability(){
 
     var room_type_id = document.getElementById("wiRoomType").value;
-    var checkin      = document.getElementById("wiCheckin").value;
-    var checkout     = document.getElementById("wiCheckout").value;
+    var checkin = document.getElementById("wiCheckin").value;
+    var checkout = document.getElementById("wiCheckout").value;
 
     if(!room_type_id || !checkin || !checkout){
         alert("Please select room type and dates.");
@@ -47,8 +47,6 @@ function checkWalkInAvailability(){
     xhr.send();
 }
 
-
-
 function searchWalkInGuest(){
 
     var email = document.getElementById("wiGuestSearch").value;
@@ -67,8 +65,8 @@ function searchWalkInGuest(){
                 var d = res.data;
                 div.innerHTML = "Guest found: <strong>" + d.name + "</strong> (ID: " + d.id + ")";
 
-                document.getElementById("wiGuestId").value          = d.id;
-                document.getElementById("wiGuestIdDisplay").value   = d.id;
+                document.getElementById("wiGuestId").value = d.id;
+                document.getElementById("wiGuestIdDisplay").value = d.id;
 
             }else{
                 div.innerHTML = "Guest not found. Please register below.";
@@ -81,12 +79,12 @@ function searchWalkInGuest(){
 
 function registerWalkInGuest(){
 
-    var name        = document.getElementById("wiName").value;
-    var email       = document.getElementById("wiEmail").value;
-    var password    = document.getElementById("wiPassword").value;
-    var phone       = document.getElementById("wiPhone").value;
+    var name = document.getElementById("wiName").value;
+    var email = document.getElementById("wiEmail").value;
+    var password = document.getElementById("wiPassword").value;
+    var phone = document.getElementById("wiPhone").value;
     var nationality = document.getElementById("wiNationality").value;
-    var id_number   = document.getElementById("wiIdNumber").value;
+    var id_number = document.getElementById("wiIdNumber").value;
 
     var xhr = new XMLHttpRequest();
     xhr.open("POST", "../Controller/WalkInController.php", true);
@@ -107,21 +105,21 @@ function registerWalkInGuest(){
 
     xhr.send(
         "action=RegisterGuest" +
-        "&name="        + encodeURIComponent(name) +
-        "&email="       + encodeURIComponent(email) +
-        "&password="    + encodeURIComponent(password) +
-        "&phone="       + encodeURIComponent(phone) +
+        "&name=" + encodeURIComponent(name) +
+        "&email=" + encodeURIComponent(email) +
+        "&password=" + encodeURIComponent(password) +
+        "&phone=" + encodeURIComponent(phone) +
         "&nationality=" + encodeURIComponent(nationality) +
-        "&id_number="   + encodeURIComponent(id_number)
+        "&id_number=" + encodeURIComponent(id_number)
     );
 }
 
 function createWalkInBooking(){
 
-    var guest_id   = document.getElementById("wiGuestId").value;
-    var room_id    = document.getElementById("wiRoomSelect").value;
-    var checkin    = document.getElementById("wiCheckin").value;
-    var checkout   = document.getElementById("wiCheckout").value;
+    var guest_id = document.getElementById("wiGuestId").value;
+    var room_id = document.getElementById("wiRoomSelect").value;
+    var checkin = document.getElementById("wiCheckin").value;
+    var checkout = document.getElementById("wiCheckout").value;
     var num_guests = document.getElementById("wiNumGuests").value;
     var room_type_id = document.getElementById("wiRoomType").value;
 
@@ -149,11 +147,11 @@ function createWalkInBooking(){
 
     xhr.send(
         "action=CreateWalkIn" +
-        "&guest_id="     + encodeURIComponent(guest_id) +
-        "&room_id="      + encodeURIComponent(room_id) +
+        "&guest_id=" + encodeURIComponent(guest_id) +
+        "&room_id=" + encodeURIComponent(room_id) +
         "&room_type_id=" + encodeURIComponent(room_type_id) +
-        "&checkin="      + encodeURIComponent(checkin) +
-        "&checkout="     + encodeURIComponent(checkout) +
-        "&num_guests="   + encodeURIComponent(num_guests)
+        "&checkin=" + encodeURIComponent(checkin) +
+        "&checkout=" + encodeURIComponent(checkout) +
+        "&num_guests=" + encodeURIComponent(num_guests)
     );
 }

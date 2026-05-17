@@ -2,16 +2,12 @@
 include_once("../DB/DBConnect.php");
 
 class DailyReportModel {
-
     private $conn;
 
     public function __construct(){
         $db = new DBConnect();
         $this->conn = $db->connect();
-    }
-
-
-    
+    }   
     public function getDailyReport($date){
 
         $report = [];

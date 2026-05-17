@@ -1,7 +1,8 @@
 <?php
 include_once("../DB/DBConnect.php");
-class Login_Model {
 
+
+class Login_Model {
     private $conn;
 
     public function __construct(){

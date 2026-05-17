@@ -1,0 +1,138 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#222;
+}
+
+.topbar{
+    width:100%;
+    background:#1e3a8a;
+    color:white;
+    padding:20px 30px;
+}
+
+.topbar h2{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.container{
+    width:95%;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.container h3{
+    margin-bottom:20px;
+    color:#1e3a8a;
+    font-size:24px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+}
+
+table thead tr{
+    background:#1e3a8a;
+}
+
+table th{
+    color:white;
+    padding:16px;
+    border:1px solid #cbd5e1;
+    font-size:16px;
+    text-align:center;
+}
+
+table tbody tr{
+    background:white !important;
+}
+
+table td{
+    background:white !important;
+    color:#000 !important;
+
+    padding:18px 14px;
+    border:1px solid #cbd5e1;
+    text-align:center;
+    font-size:15px;
+
+    opacity:1 !important;
+    visibility:visible !important;
+
+    white-space:normal;
+    word-break:break-word;
+    overflow-wrap:break-word;
+}
+
+table tbody tr:nth-child(even) td{
+    background:#f8fbff !important;
+    color:#000 !important;
+}
+
+table tbody tr:hover td{
+    background:#e8f0ff !important;
+    color:#000 !important;
+}
+label{
+    font-size:16px;
+    font-weight:600;
+}
+
+input[type="text"]{
+    width:350px;
+    padding:12px;
+    margin-top:10px;
+    border:1px solid #cbd5e1;
+    border-radius:6px;
+    font-size:15px;
+    outline:none;
+}
+
+button{
+    padding:12px 22px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:bold;
+    margin-left:10px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+#checkOutResult,
+#checkOutMsg{
+    margin-top:20px;
+    padding:15px;
+    background:#f8fafc;
+    border:1px solid #cbd5e1;
+    border-radius:8px;
+    color:#000;
+}
+
+@media screen and (max-width:900px){
+
+    .container{
+        overflow-x:auto;
+    }
+
+    table{
+        min-width:1000px;
+    }
+}

@@ -1,17 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <title>Walk-In Booking</title>
-    <link rel="stylesheet" href="../Asset/WalkInStyle.css">
+    <link rel="stylesheet" href="../Asset/WalkInStyle.css">  
+    <script src="../Asset/WalkIn_ajax.js"></script>
+
 </head>
 <body>
 
     <div class="topbar">
         <h2>Hotel Front Desk — Walk-In</h2>
-        <div>
-            <a href="../Controller/ReceptionistController.php?action=Logout">Logout</a>
-        </div>
     </div>
 
     <div class="container">
@@ -30,16 +28,12 @@
         <input type="date" id="wiCheckin">
 
         <label>Check-out Date:</label>
-        <input type="date" id="wiCheckout">
+        <input type="date" id="wiCheckout"></br>
 
-        <br><br>
         <button onclick="checkWalkInAvailability()">Check Availability</button>
 
         <div id="wiAvailabilityResult"></div>
 
-        <hr>
-
-        <!-- STEP 2: Guest Details -->
         <h4>Guest Details</h4>
         <p>Search existing guest by email, or fill in details to register a new guest.</p>
 
@@ -74,9 +68,6 @@
 
         <div id="wiRegisterMsg"></div>
 
-        <hr>
-
-        <!-- STEP 3: Create Booking -->
         <h4>Create Booking & Check-In</h4>
 
         <input type="hidden" id="wiGuestId">
@@ -89,16 +80,15 @@
         <select id="wiRoomSelect"></select>
 
         <label>Number of Guests:</label>
-        <input type="number" id="wiNumGuests" value="1" min="1">
-
-        <br><br>
+        <input type="number" id="wiNumGuests" value="1" min="1"></br>
+        
         <button onclick="createWalkInBooking()">Create Booking & Check-In</button>
 
         <div id="wiBookingMsg"></div>
 
     </div>
 
-    <script src="../Asset/WalkIn_ajax.js"></script>
+
     <div class="back-section">
     <a href="ReceptionistDashboardView.php">
         <button class="back-btn">← Back Dashboard</button>

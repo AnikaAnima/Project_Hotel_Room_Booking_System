@@ -1,5 +1,10 @@
 <?php
 session_start();
+ 
+if(!isset($_SESSION["receptionist_email"])){
+    echo json_encode(["status" => "fail", "message" => "Unauthorized"]);
+    exit;
+}
 
 include_once("../Model/WalkInModel.php");
 header("Content-Type: application/json");
@@ -11,8 +16,8 @@ if($_SERVER["REQUEST_METHOD"] === "GET"){
     if(isset($_GET["action"]) && $_GET["action"] === "CheckAvailability"){
 
         $room_type_id = $_GET["room_type_id"] ?? "";
-        $checkin  = $_GET["checkin"]      ?? "";
-        $checkout = $_GET["checkout"]     ?? "";
+        $checkin  = $_GET["checkin"] ?? "";
+        $checkout = $_GET["checkout"] ?? "";
 
         $data = $WalkInModel->checkAvailability($room_type_id, $checkin, $checkout);
 
@@ -24,7 +29,6 @@ if($_SERVER["REQUEST_METHOD"] === "GET"){
     if(isset($_GET["action"]) && $_GET["action"] === "SearchGuest"){
 
         $email = $_GET["email"] ?? "";
-
         $data = $WalkInModel->searchGuestByEmail($email);
 
         if($data){

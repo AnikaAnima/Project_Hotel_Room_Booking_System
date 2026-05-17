@@ -15,9 +15,6 @@ if (!isset($_SESSION["receptionist_email"])) {
 
     <div class="topbar">
         <h2>Hotel Front Desk — Dashboard</h2>
-        <div>
-            <a href="../Controller/ReceptionistController.php?action=Logout">Logout</a>
-        </div>
     </div>
 
     <div class="nav">
@@ -30,6 +27,8 @@ if (!isset($_SESSION["receptionist_email"])) {
         <a href="BookingModifyView.php">Modify Booking</a>
         <a href="RoomStatusView.php">Room Status</a>
         <a href="DailyReportView.php">Daily Report</a>
+        <a href="ReceptionistLogOut.php">Logout</a>
+
     </div>
 
     <div class="container">
@@ -58,6 +57,7 @@ if (!isset($_SESSION["receptionist_email"])) {
     <script>
         loadDashboard();
     </script>
+    
 
 </body>
 </html>

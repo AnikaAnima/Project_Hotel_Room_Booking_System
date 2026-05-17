@@ -1,4 +1,3 @@
-/* ===== BODY ===== */
 body {
     margin: 0;
     padding: 0;
@@ -6,8 +5,6 @@ body {
     background: linear-gradient(to right, #e0f2fe, #f8fafc);
     min-height: 100vh;
 }
-
-/* ===== TOPBAR ===== */
 .topbar {
     background: #1e3a8a;
     color: white;
@@ -21,7 +18,6 @@ body {
     letter-spacing: 1px;
 }
 
-/* ===== MAIN CONTAINER ===== */
 .container {
     width: 80%;
     max-width: 900px;
@@ -32,7 +28,6 @@ body {
     box-shadow: 0 8px 25px rgba(0,0,0,0.12);
 }
 
-/* ===== HEADINGS ===== */
 h3 {
     text-align: center;
     color: #1e40af;
@@ -40,7 +35,6 @@ h3 {
     font-size: 30px;
 }
 
-/* ===== LABEL ===== */
 label {
     display: block;
     font-weight: bold;
@@ -49,7 +43,6 @@ label {
     font-size: 16px;
 }
 
-/* ===== DATE INPUT ===== */
 input[type="date"] {
     width: 100%;
     padding: 12px;
@@ -66,7 +59,6 @@ input[type="date"]:focus {
     box-shadow: 0 0 8px rgba(37, 99, 235, 0.3);
 }
 
-/* ===== BUTTON ===== */
 button {
     margin-top: 20px;
     padding: 12px 25px;
@@ -85,7 +77,6 @@ button:hover {
     transform: translateY(-2px);
 }
 
-/* ===== REPORT RESULT ===== */
 #dailyReportResult {
     margin-top: 35px;
     background: #f8fafc;
@@ -96,7 +87,6 @@ button:hover {
     box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
 }
 
-/* ===== REPORT TABLE STYLE ===== */
 #dailyReportResult table {
     width: 100%;
     border-collapse: collapse;
@@ -119,7 +109,6 @@ button:hover {
     background: #eff6ff;
 }
 
-/* ===== RESPONSIVE ===== */
 @media screen and (max-width: 768px) {
 
     .container {
@@ -130,15 +119,12 @@ button:hover {
     .topbar {
         padding: 15px 20px;
     }
-
     .topbar h2 {
         font-size: 22px;
     }
-
     h3 {
         font-size: 24px;
     }
-
     button {
         width: 100%;
     }

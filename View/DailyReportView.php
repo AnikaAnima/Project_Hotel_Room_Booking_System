@@ -3,6 +3,7 @@
 <head>
     <title>Daily Report</title>
     <link rel="stylesheet" href="../Asset/DailyReportStyle.css">
+    <script src="../Asset/DailyReport_ajax.js"></script>
 </head>
 <body>
 
@@ -10,7 +11,6 @@
         <h2>Hotel Front Desk — Daily Report</h2>
         
     </div>
-
     <div class="container">
 
         <h3>Daily Operations Report</h3>
@@ -23,12 +23,15 @@
 
     </div>
 
-    <script src="../Asset/DailyReport_ajax.js"></script>
     <script>
         var today = new Date().toISOString().split('T')[0];
         document.getElementById("reportDate").value = today;
         loadDailyReport();
     </script>
+
+     <a href="ReceptionistDashboardView.php">
+        <button class="back-btn">← Back Dashboard</button>
+    </a>
 
 </body>
 </html>

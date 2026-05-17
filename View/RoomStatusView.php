@@ -1,13 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <title>Room Status Board</title>
     <link rel="stylesheet" href="../Asset/RoomStatusStyle.css">
+    <script src="../Asset/RoomStatus_ajax.js"></script>
+
 </head>
 <body>
-
-
    
     <div class="container">
 
@@ -30,10 +29,7 @@
             <option value="2">Deluxe</option>
             <option value="3">Suite</option>
         </select>
-
-        <button onclick="loadRoomStatus()">Refresh</button>
-
-        <br><br>
+        </br>
 
         <table border="1" width="100%">
             <thead>
@@ -51,10 +47,10 @@
 
     </div>
 
-    <script src="../Asset/RoomStatus_ajax.js"></script>
     <script>
         loadRoomStatus();
     </script>
+    
     <div class="back-section">
     <a href="ReceptionistDashboardView.php">
         <button class="back-btn">← Back Dashboard</button>

@@ -151,31 +151,28 @@ VALUES
 -- =====================================
 -- INSERT BILLING FOR CHECK-OUT BOOKINGS
 -- =====================================
-INSERT INTO billing
-(booking_id, guest_id, base_amount, extras_amount, discount_amount, total_amount, payment_method, payment_status)
+INSERT INTO billing (
+    booking_id,
+    guest_id,
+    base_amount,
+    extras_amount,
+    discount_amount,
+    total_amount,
+    payment_method,
+    payment_status,
+    paid_at,
+    receipt_path
+)
 VALUES
--- Carol's bill - unpaid (receptionist needs to process)
-(
-    (SELECT b.id FROM bookings b JOIN users u ON b.guest_id = u.id WHERE u.email = 'carol@example.com' AND b.status = 'checked_in' LIMIT 1),
-    (SELECT id FROM users WHERE email = 'carol@example.com'),
-    160.00,
-    10.00,
-    0.00,
-    170.00,
-    NULL,
-    'pending'
-),
--- David's bill - already paid (receptionist can proceed with check-out)
-(
-    (SELECT b.id FROM bookings b JOIN users u ON b.guest_id = u.id WHERE u.email = 'david@example.com' AND b.status = 'checked_in' LIMIT 1),
-    (SELECT id FROM users WHERE email = 'david@example.com'),
-    300.00,
-    20.00,
-    0.00,
-    320.00,
-    'Cash',
-    'paid'
-);
+(1, 1, 7000.00, 500.00, 0.00, 7500.00, 'cash', 'paid', '2026-05-18 12:30:00', '/receipts/r1.pdf'),
+
+(2, 2, 22000.00, 1000.00, 2000.00, 21000.00, 'card', 'paid', '2026-05-20 15:00:00', '/receipts/r2.pdf'),
+
+(3, 3, 17000.00, 0.00, 0.00, 17000.00, 'mobile_banking', 'pending', NULL, NULL),
+
+(4, 1, 7000.00, 300.00, 1000.00, 6300.00, 'cash', 'paid', '2026-05-22 10:10:00', '/receipts/r4.pdf'),
+
+(5, 2, 16500.00, 0.00, 500.00, 16000.00, 'card', 'paid', '2026-05-24 18:45:00', '/receipts/r5.pdf');
 
 
 -- =====================================
